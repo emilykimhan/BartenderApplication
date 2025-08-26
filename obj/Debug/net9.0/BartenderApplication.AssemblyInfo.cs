@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BartenderApplication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6135f6f2bb776dd82113db9d50e15d5e275a1f0b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+89febaa8bdd1a4f0fb9cd10e9867d558382d7992")]
 [assembly: System.Reflection.AssemblyProductAttribute("BartenderApplication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BartenderApplication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
