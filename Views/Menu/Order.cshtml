@@ -1,0 +1,18 @@
+@model BartenderApplication.Models.Order
+
+@{
+    ViewData["Title"] = "Place Order";
+}
+
+<h2>Order: @Model.DrinkName</h2>
+
+<form asp-action="Order" method="post">
+    <input type="hidden" asp-for="DrinkName" />
+
+    <div>
+        <label asp-for="CustomerName">Your Name</label>
+        <input asp-for="CustomerName" class="form-control" required />
+    </div>
+
+    <button type="submit" class="btn btn-success" style="margin-top:10px;">Place Order</button>
+</form>

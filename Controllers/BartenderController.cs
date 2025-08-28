@@ -2,7 +2,6 @@
 /* Controller to manage bartender-specific actions */
 
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
 using BartenderApplication.Data;
 using BartenderApplication.Models;
 
@@ -17,16 +16,48 @@ namespace BartenderApplication.Controllers
             _context = context;
         }
 
-        // GET: /Bartender/Queue
+        // GET: Order queue
         public IActionResult Queue()
         {
-            // Include OrderItems and Menu details
-            var orders = _context.Orders
-                .Include(o => o.OrderItems)
-                .ThenInclude(oi => oi.Menu)
-                .ToList();
-
+            var orders = _context.Orders.ToList();
             return View(orders);
         }
+
+        // GET: Update status of an order
+        public IActionResult UpdateStatus(int id, string status)
+        {
+            var order = _context.Orders.FirstOrDefault(o => o.Id == id);
+            if (order != null)
+            {
+                order.Status = status;
+                _context.SaveChanges();
+            }
+
+            return RedirectToAction("Queue");
+        }
+
+        // GET: Bartender/Delete/5
+        public IActionResult Delete(int id)
+        {
+            var order = _context.Orders.FirstOrDefault(o => o.Id == id);
+            if (order == null) return NotFound();
+
+            return View(order); // optional confirmation view
+        }
+
+        // POST: Bartender/Delete/5
+        [HttpPost, ActionName("DeleteConfirmed")]
+        [ValidateAntiForgeryToken]
+        public IActionResult DeleteConfirmed(int id)
+        {
+            var order = _context.Orders.FirstOrDefault(o => o.Id == id);
+            if (order == null) return NotFound();
+
+            _context.Orders.Remove(order);
+            _context.SaveChanges();
+
+            return RedirectToAction("Queue"); // back to order queue
+        }
+
     }
 }

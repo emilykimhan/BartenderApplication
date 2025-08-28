@@ -1,5 +1,5 @@
 ﻿@{
-    ViewData[index: "Title"] = "Home Page";
+    ViewData[index: "Title"] = "Bartender Application";
 }
 
 <div class="text-center">
@@ -7,12 +7,12 @@
     <p class="lead">Order drinks or manage the bar queue below.</p>
 
     <div class="mt-4">
-        <a class="btn btn-primary btn-lg mx-2" asp-controller="Order" asp-action="Create">
-            Place a Drink Order
+        <a class="btn btn-light btn-lg mx-2" asp-controller="Menu" asp-action="Index">
+            Place a Drink Order (Patron)
         </a>
 
-        <a class="btn btn-success btn-lg mx-2" asp-controller="Bartender" asp-action="Queue">
-            View Order Queue
+        <a class="btn btn-light btn-lg mx-2" asp-controller="Bartender" asp-action="Queue">
+            View Order Queue (Bartender)
         </a>
     </div>
 </div>

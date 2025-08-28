@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "ih9ryHTqJidVLIkmpgOvAOdbBV749YfJDoz/TnTYdi4=",
+  "Hash": "i+0aG/5fq80EpSqNlwT458G8IRai9ehI82l0YuLUKOo=",
   "Source": "BartenderApplication",
   "BasePath": "_content/BartenderApplication",
   "Mode": "Default",
@@ -689,12 +689,12 @@
       "OriginalItemSpec": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
     },
     {
-      "Identity": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/kxsv3w1wlk-b9sayid5wm.gz",
+      "Identity": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/kxsv3w1wlk-4mn2ep74bj.gz",
       "SourceId": "BartenderApplication",
       "SourceType": "Discovered",
       "ContentRoot": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/",
       "BasePath": "_content/BartenderApplication",
-      "RelativePath": "css/site#[.{fingerprint=b9sayid5wm}]?.css.gz",
+      "RelativePath": "css/site#[.{fingerprint=4mn2ep74bj}]?.css.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -703,8 +703,8 @@
       "RelatedAsset": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/wwwroot/css/site.css",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "pw5l7j5n1s",
-      "Integrity": "KbRAtTdCZlkPQMEP8615MCQRMWQsaAwQYpxvPAoetmA=",
+      "Fingerprint": "8kbzyhguqm",
+      "Integrity": "SOtjZmDUd2Jky0pzGXKEFWE9/UjCKthmhKMphYHSf+4=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/wwwroot/css/site.css"
@@ -1417,8 +1417,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "b9sayid5wm",
-      "Integrity": "j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg=",
+      "Fingerprint": "4mn2ep74bj",
+      "Integrity": "9NlDU96RUkCjONPgGxwb9maA70Ac3MtDW/iMLfKl1vQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot/css/site.css"
@@ -3324,13 +3324,13 @@
       ]
     },
     {
-      "Route": "css/site.b9sayid5wm.css",
-      "AssetFile": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/kxsv3w1wlk-b9sayid5wm.gz",
+      "Route": "css/site.4mn2ep74bj.css",
+      "AssetFile": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/kxsv3w1wlk-4mn2ep74bj.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.003134796238"
+          "Quality": "0.001851851852"
         }
       ],
       "ResponseHeaders": [
@@ -3340,15 +3340,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "318"
+          "Value": "539"
         },
         {
           "Name": "ETag",
-          "Value": "\"KbRAtTdCZlkPQMEP8615MCQRMWQsaAwQYpxvPAoetmA=\""
+          "Value": "\"SOtjZmDUd2Jky0pzGXKEFWE9/UjCKthmhKMphYHSf+4=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 26 Aug 2025 00:39:53 GMT"
+          "Value": "Thu, 28 Aug 2025 03:02:46 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3368,13 +3368,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg=\""
+          "Value": "W/\"9NlDU96RUkCjONPgGxwb9maA70Ac3MtDW/iMLfKl1vQ=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "b9sayid5wm"
+          "Value": "4mn2ep74bj"
         },
         {
           "Name": "label",
@@ -3382,12 +3382,12 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg="
+          "Value": "sha256-9NlDU96RUkCjONPgGxwb9maA70Ac3MtDW/iMLfKl1vQ="
         }
       ]
     },
     {
-      "Route": "css/site.b9sayid5wm.css",
+      "Route": "css/site.4mn2ep74bj.css",
       "AssetFile": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/wwwroot/css/site.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -3397,7 +3397,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "667"
+          "Value": "1149"
         },
         {
           "Name": "Content-Type",
@@ -3405,11 +3405,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg=\""
+          "Value": "\"9NlDU96RUkCjONPgGxwb9maA70Ac3MtDW/iMLfKl1vQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 26 Aug 2025 00:39:53 GMT"
+          "Value": "Thu, 28 Aug 2025 03:02:46 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3419,7 +3419,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "b9sayid5wm"
+          "Value": "4mn2ep74bj"
         },
         {
           "Name": "label",
@@ -3427,13 +3427,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg="
+          "Value": "sha256-9NlDU96RUkCjONPgGxwb9maA70Ac3MtDW/iMLfKl1vQ="
         }
       ]
     },
     {
-      "Route": "css/site.b9sayid5wm.css.gz",
-      "AssetFile": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/kxsv3w1wlk-b9sayid5wm.gz",
+      "Route": "css/site.4mn2ep74bj.css.gz",
+      "AssetFile": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/kxsv3w1wlk-4mn2ep74bj.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3442,7 +3442,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "318"
+          "Value": "539"
         },
         {
           "Name": "Content-Type",
@@ -3450,11 +3450,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"KbRAtTdCZlkPQMEP8615MCQRMWQsaAwQYpxvPAoetmA=\""
+          "Value": "\"SOtjZmDUd2Jky0pzGXKEFWE9/UjCKthmhKMphYHSf+4=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 26 Aug 2025 00:39:53 GMT"
+          "Value": "Thu, 28 Aug 2025 03:02:46 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3472,7 +3472,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "b9sayid5wm"
+          "Value": "4mn2ep74bj"
         },
         {
           "Name": "label",
@@ -3480,18 +3480,18 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-KbRAtTdCZlkPQMEP8615MCQRMWQsaAwQYpxvPAoetmA="
+          "Value": "sha256-SOtjZmDUd2Jky0pzGXKEFWE9/UjCKthmhKMphYHSf+4="
         }
       ]
     },
     {
       "Route": "css/site.css",
-      "AssetFile": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/kxsv3w1wlk-b9sayid5wm.gz",
+      "AssetFile": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/kxsv3w1wlk-4mn2ep74bj.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.003134796238"
+          "Quality": "0.001851851852"
         }
       ],
       "ResponseHeaders": [
@@ -3501,15 +3501,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "318"
+          "Value": "539"
         },
         {
           "Name": "ETag",
-          "Value": "\"KbRAtTdCZlkPQMEP8615MCQRMWQsaAwQYpxvPAoetmA=\""
+          "Value": "\"SOtjZmDUd2Jky0pzGXKEFWE9/UjCKthmhKMphYHSf+4=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 26 Aug 2025 00:39:53 GMT"
+          "Value": "Thu, 28 Aug 2025 03:02:46 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3529,13 +3529,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg=\""
+          "Value": "W/\"9NlDU96RUkCjONPgGxwb9maA70Ac3MtDW/iMLfKl1vQ=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg="
+          "Value": "sha256-9NlDU96RUkCjONPgGxwb9maA70Ac3MtDW/iMLfKl1vQ="
         }
       ]
     },
@@ -3550,7 +3550,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "667"
+          "Value": "1149"
         },
         {
           "Name": "Content-Type",
@@ -3558,11 +3558,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg=\""
+          "Value": "\"9NlDU96RUkCjONPgGxwb9maA70Ac3MtDW/iMLfKl1vQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 26 Aug 2025 00:39:53 GMT"
+          "Value": "Thu, 28 Aug 2025 03:02:46 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3572,13 +3572,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-j6fhJSuuyLpOSLuPJU0TsDV0iNjor5S3rDnvxJrt4bg="
+          "Value": "sha256-9NlDU96RUkCjONPgGxwb9maA70Ac3MtDW/iMLfKl1vQ="
         }
       ]
     },
     {
       "Route": "css/site.css.gz",
-      "AssetFile": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/kxsv3w1wlk-b9sayid5wm.gz",
+      "AssetFile": "/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/kxsv3w1wlk-4mn2ep74bj.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3587,7 +3587,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "318"
+          "Value": "539"
         },
         {
           "Name": "Content-Type",
@@ -3595,11 +3595,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"KbRAtTdCZlkPQMEP8615MCQRMWQsaAwQYpxvPAoetmA=\""
+          "Value": "\"SOtjZmDUd2Jky0pzGXKEFWE9/UjCKthmhKMphYHSf+4=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 26 Aug 2025 00:39:53 GMT"
+          "Value": "Thu, 28 Aug 2025 03:02:46 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3617,7 +3617,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-KbRAtTdCZlkPQMEP8615MCQRMWQsaAwQYpxvPAoetmA="
+          "Value": "sha256-SOtjZmDUd2Jky0pzGXKEFWE9/UjCKthmhKMphYHSf+4="
         }
       ]
     },

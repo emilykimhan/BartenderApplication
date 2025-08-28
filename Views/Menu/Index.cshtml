@@ -1,0 +1,30 @@
+@model IEnumerable<BartenderApplication.Models.Menu>
+
+@{
+    ViewData["Title"] = "Drink Menu";
+}
+
+<div class="text-center mb-5">
+    <h1 class="display-4"><i class="fa-solid fa-martini-glass"></i> Cocktail Menu</h1>
+    <p class="lead">Choose your perfect cocktail 🍸</p>
+</div>
+
+<div class="row">
+    @foreach (var drink in Model)
+    {
+        <div class="col-md-4">
+            <div class="drink-card">
+                <h3>@drink.Name</h3>
+                <p>@drink.Category</p>
+                <p><strong>Price:</strong> $@drink.Price</p>
+
+                <a class="btn btn-martini" 
+                   asp-controller="Menu"
+                   asp-action="Order"
+                   asp-route-id="@drink.Id">
+                   Order Now
+                </a>
+            </div>
+        </div>
+    }
+</div>

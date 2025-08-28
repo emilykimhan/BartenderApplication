@@ -140,7 +140,6 @@
 /Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
 /Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/scopedcss/bundle/BartenderApplication.styles.css
 /Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/scopedcss/projectbundle/BartenderApplication.bundle.scp.css
-/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/kxsv3w1wlk-b9sayid5wm.gz
 /Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/ylvn1xbzhx-61n19gt1b8.gz
 /Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/9zwmujtupn-xtxxf3hu2r.gz
 /Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/rcjnq8j32l-bqjiyaj88i.gz
@@ -220,3 +219,4 @@
 /Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/BartenderApplication.genruntimeconfig.cache
 /Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/ref/BartenderApplication.dll
 /Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/BartenderApplication.sourcelink.json
+/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/obj/Debug/net9.0/compressed/kxsv3w1wlk-4mn2ep74bj.gz

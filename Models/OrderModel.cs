@@ -1,15 +1,23 @@
 /* responsible for getting cocktail order information from the database */
 /* represents a customer's order */
 
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+
 namespace BartenderApplication.Models
 {
     public class Order
     {
-        public int Id { get; set; } // primary key
-        public string CustomerName { get; set; } = string.Empty; // name of customer placing order
-        public string DrinkName { get; set; } = string.Empty;// name of drink ordered
-        public DateTime OrderTime { get; set; } // time order was placed
-        public string Status { get; set; } = "Pending"; // status of order (e.g., Pending, In Progress, Completed)
-        public List<OrderItem> OrderItems { get; set; } = new List<OrderItem>(); // list of items in the order
+        [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)] // <-- Auto increment
+        public int Id { get; set; }
+
+        public string DrinkName { get; set; } = string.Empty;
+
+        public string CustomerName { get; set; } = string.Empty;
+
+        public DateTime OrderTime { get; set; }
+
+        public string Status { get; set; } = "Pending";
     }
 }

@@ -36,8 +36,12 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/Views/Order/Create.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3MvT3JkZXIvQ3JlYXRlLmNzaHRtbA==
+[/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/Views/Menu/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTWVudS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/Views/Menu/Order.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvTWVudS9PcmRlci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/emily/Library/CloudStorage/OneDrive-UniversityofNorthFlorida/BartenderApplicationMVCFolder/BartenderApplication/Views/Shared/Error.cshtml]
